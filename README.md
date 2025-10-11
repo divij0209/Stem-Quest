@@ -1,146 +1,105 @@
-# 🚀 STEM Quest - Gamified Learning Platform
+# 🚀 STEM Quest - A Gamified Learning Platform
 
-A modern, interactive STEM learning website designed for students in grades 6-10. Built with React and Tailwind CSS, featuring a clean, modular architecture ready for future game integration.
-🔗 **Live Demo:** [Click here to explore STEM Quest](https://stem-quest-sigma.vercel.app/)
+A modern, interactive STEM learning website designed for students in grades 6-10. Built with React and Tailwind CSS, this platform features a clean, modular architecture ready for future game integration.
 
+> **Note:** This is a fork of the original [Stem-Quest repository by hrshittt](https://github.com/hrshittt/Stem-Quest). This version is maintained by [divij0209](https://github.com/divij0209) for further development and customization.
 
-## ✨ Features
-
-### 🎯 **Core Learning Structure**
-- **Grade Selection**: Choose from grades 6-10
-- **Subject Categories**: 4 main subjects per grade
-  - 🧮 **Mathematics**: Numbers, algebra, geometry, statistics
-  - 🔬 **Science**: Biology, physics, chemistry, earth science
-  - 🧠 **Problem Solving & Critical Thinking**: Logic puzzles, reasoning games
-  - 💻 **Technology & Everyday STEM**: Modern tech, sustainability, AI basics
-
-### 🎨 **User Experience**
-- **Video Background**: Engaging full-screen video with dark overlay
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile
-- **Smooth Animations**: Staggered card animations and hover effects
-- **Intuitive Navigation**: Clear breadcrumb navigation between levels
-- **Beautiful UI**: Modern glass-morphism design with STEM-themed colors
-
-### 🔧 **Technical Features**
-- **Modular Architecture**: Clean, extensible component structure
-- **State Management**: Efficient React state handling for navigation
-- **Data-Driven**: Centralized data structure for easy content updates
-- **Performance Optimized**: Smooth animations and transitions
-- **Future-Ready**: Designed for easy game and content integration
-
-## 🛠️ Technology Stack
-
-- **Frontend**: React 18 with functional components and hooks
-- **Styling**: Tailwind CSS 3 with custom animations
-- **Build Tool**: Vite for fast development
-- **Architecture**: Component-based with centralized data management
-
-## 📁 Project Structure
-
-```
-src/
-├── components/              # React components
-│   ├── Hero.jsx            # Homepage with video background
-│   ├── GradeSelection.jsx  # Grade selection interface
-│   ├── SubjectSelection.jsx # Subject selection for chosen grade
-│   ├── TopicSelection.jsx  # Topic selection for chosen subject
-│   ├── FloatingParticles.jsx # Background animation component
-│   ├── Navbar.jsx          # Navigation component
-│   ├── AboutSection.jsx    # About STEM Quest
-│   ├── WhyGamifiedSection.jsx # Benefits of gamified learning
-│   └── Footer.jsx          # Footer with links
-├── data/                   # Data and configuration
-│   └── gradeData.js        # Complete grade-wise topic data
-├── App.jsx                 # Main app with routing logic
-├── main.jsx                # Entry point
-└── index.css               # Global styles and animations
-```
-
-## 🚀 Getting Started
-
-### **Prerequisites**
-- Node.js (version 16 or higher)
-- npm or yarn
-
-### **Installation**
-1. **Clone the project**
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-3. **Start development server**:
-   ```bash
-   npm run dev
-   ```
-4. **Open browser** at `http://localhost:3000`
-
-### **Build for Production**
-```bash
-npm run build
-npm run preview
-```
-
-## 🔮 Future Enhancements
-
-### **Game Integration**
-- Interactive quizzes for each topic
-- Progress tracking and achievements
-- Gamified learning challenges
-- Student performance analytics
-
-### **Content Expansion**
-- Additional grade levels (11-12)
-- More subjects and topics
-- Interactive simulations
-- Video lessons and explanations
-
-### **User Features**
-- Student accounts and profiles
-- Teacher dashboard
-- Parent progress reports
-- Learning path customization
-
-## 🎨 Customization
-
-### **Adding New Topics**
-Edit `src/data/gradeData.js` to add new topics or modify existing ones.
-
-### **Styling Changes**
-- Colors: Modify `tailwind.config.js`
-- Animations: Update `src/index.css`
-- Layout: Adjust component Tailwind classes
-
-### **Content Updates**
-- Topic descriptions in `gradeData.js`
-- Subject information in component files
-- Navigation structure in `App.jsx`
-
-## 📱 Responsive Design
-
-The website is fully responsive with breakpoints:
-- **Mobile**: < 768px
-- **Tablet**: 768px - 1024px
-- **Desktop**: > 1024px
-
-## 🤝 Contributing
-
-This project is designed to be easily extensible. Feel free to:
-- Add new features and components
-- Improve the UI/UX design
-- Enhance the learning content
-- Optimize performance
-
-## 📄 License
-
-MIT License - feel free to use and modify for your educational projects.
-
-## 📞 Support
-
-For questions or support, please refer to the project documentation or create an issue in the repository.
+🔗 **Live Demo:** [Link to Your Deployed App Here] *(Update this link after deploying!)*
 
 ---
 
-**Built with ❤️ for STEM education and learning**
+## ✨ Features
 
-*Empowering students to explore, learn, and grow through interactive STEM experiences.*
-"# Stem-Quest" 
+### 🎯 Core Learning Structure
+- **Grade Selection**: Choose from grades 6-10.
+- **Subject Categories**: Four main subjects per grade:
+  - 🧮 **Mathematics**: Numbers, algebra, geometry, statistics.
+  - 🔬 **Science**: Biology, physics, chemistry, earth science.
+  - 🧠 **Problem Solving**: Logic puzzles and reasoning games.
+  - 💻 **Technology**: Modern tech, sustainability, and AI basics.
+
+### 🎨 User Experience
+- **Engaging UI**: Full-screen video background with a modern glass-morphism design.
+- **Fully Responsive**: Adapts perfectly to desktop, tablet, and mobile devices.
+- **Smooth Animations**: Staggered card animations and satisfying hover effects.
+- **Intuitive Navigation**: Clear breadcrumb navigation to easily move between levels.
+
+### 🔧 Technical Details
+- **Modular Architecture**: Clean, extensible component structure for easy maintenance.
+- **State Management**: Efficient React state handling for seamless navigation.
+- **Data-Driven**: Content is managed from a central data file (`gradeData.js`), making updates simple.
+- **Future-Ready**: Designed for easy integration of new games, topics, and features.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frontend**: **React 18** (with Hooks)
+- **Styling**: **Tailwind CSS 3**
+- **Build Tool**: **Vite**
+- **Architecture**: Component-based with centralized data management.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v16 or higher recommended)
+- npm (or yarn/pnpm)
+
+### Installation & Setup
+
+1.  **Clone this repository:**
+    ```bash
+    git clone [https://github.com/divij0209/Stem-Quest.git](https://github.com/divij0209/Stem-Quest.git)
+    ```
+
+2.  **Navigate to the project directory:**
+    ```bash
+    cd Stem-Quest
+    ```
+
+3.  **Install the dependencies:**
+    ```bash
+    npm install
+    ```
+
+4.  **Start the development server:**
+    ```bash
+    npm run dev
+    ```
+
+5.  **Open your browser** and visit `http://localhost:5173` (or the address shown in your terminal).
+
+---
+
+## 🔮 Future Enhancements
+
+The following features are planned for future development:
+- **Game Integration**: Interactive quizzes, progress tracking, and achievements.
+- **Content Expansion**: Additional grade levels (11-12), more subjects, and video lessons.
+- **User Accounts**: Student profiles, teacher dashboards, and parent progress reports.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have ideas for new features, bug fixes, or improvements, please feel free to:
+
+1.  Fork the repository.
+2.  Create a new branch (`git checkout -b feature/YourAmazingFeature`).
+3.  Make your changes.
+4.  Commit your changes (`git commit -m 'Add some AmazingFeature'`).
+5.  Push to the branch (`git push origin feature/YourAmazingFeature`).
+6.  Open a **Pull Request**.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License. Feel free to use and modify it for your own educational projects. See the `LICENSE` file for details.
+
+---
+
+**Built with ❤️ for STEM education.**
+*Empowering students to explore, learn, and grow.*
